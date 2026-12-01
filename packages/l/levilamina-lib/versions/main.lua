@@ -17,10 +17,10 @@ local deps_common = {
     "stb 2025.03.14"
 }
 local deps_server = {
-    "bedrockdata v26.60.6-server.18"
+    "bedrockdata v26.60.6-server.19"
 }
 local deps_client = {
-    "bedrockdata v26.60.5-client.18"
+    "bedrockdata v26.60.5-client.20"
 }
 
 function load(package)
